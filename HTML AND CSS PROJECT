@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Me</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>About Me</h1>
+
+    <p>My name is __________________.</p>
+
+    <h2>My Interests</h2>
+
+    <ul>
+        <li>__________________</li>
+        <li>__________________</li>
+        <li>__________________</li>
+    </ul>
+
+    <h2>My Favourite Subject</h2>
+
+    <p>My favourite subject is __________________.</p>
+
+</body>
+</html>
